@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="965048e0babd4576af339b1f97b944c5" Name="Diagram1" ZoomLevel="101">
+        <EntityTypeShape EntityType="baggage_portal_systemModel.baggage_registration" Width="1.5" PointX="5.25" PointY="25" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.blacklist" Width="1.5" PointX="8.25" PointY="25.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.confiscated_item" Width="1.5" PointX="5.25" PointY="19.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.flight" Width="1.5" PointX="3" PointY="25.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.incident" Width="1.5" PointX="5.25" PointY="30" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.inspection" Width="1.5" PointX="8.25" PointY="29.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.suitcase" Width="1.5" PointX="3" PointY="33.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.tracking" Width="1.5" PointX="8.25" PointY="21.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="baggage_portal_systemModel.users" Width="1.5" PointX="0.75" PointY="14.875" IsExpanded="true" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__baggage_r__fligh__3B75D760" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__baggage_r__opera__3C69FB99" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__baggage_r__passe__3D5E1FD2" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__baggage_r__suitc__3E52440B" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__blacklist__added__3F466844" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__blacklist__owner__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__blacklist__suitc__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__confiscat__inspe__4222D4EF" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__confiscat__suitc__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__flight__operator__440B1D61" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__incident__flight__44FF419A" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__tracking__flight__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__incident__respon__45F365D3" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__incident__suitca__46E78A0C" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__inspectio__inspe__47DBAE45" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__inspectio__suitc__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__suitcase__owner___49C3F6B7" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__tracking__suitca__4CA06362" ManuallyRouted="false" />
+        <AssociationConnector Association="baggage_portal_systemModel.FK__tracking__scanne__4BAC3F29" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
