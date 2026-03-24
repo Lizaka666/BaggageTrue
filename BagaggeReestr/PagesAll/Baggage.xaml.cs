@@ -26,6 +26,14 @@ namespace BagaggeReestr.PagesAll
         {
             InitializeComponent();
             InitializePage();
+            this.IsVisibleChanged += (s, e) =>
+            {
+                if (this.IsVisible)
+                {
+                    // Как только вернулись на страницу — обновляем список
+                    LoadBaggage();
+                }
+            };
         }
         private void InitializePage()
         {
@@ -41,10 +49,12 @@ namespace BagaggeReestr.PagesAll
         }
         private void LoadBaggage()
         {
-            // Получаем все рецепты из базы данных
-            var suitcase = ClassAppConnect.model01.suitcase.ToList();
+            // Фильтруем список по полю owner_id
+            var suitcase = ClassAppConnect.model01.suitcase
+                                          .Where(x => x.owner_id == AppConnect.ClassAppConnect.CurrentUser.id)
+                                          .ToList();
 
-            // Устанавливаем источник данных для ListView
+            // Устанавливаем источник данных
             listBaggage.ItemsSource = suitcase;
         }
         private void Button_Click(object sender, RoutedEventArgs e)//новый багаж
@@ -54,12 +64,13 @@ namespace BagaggeReestr.PagesAll
 
         private void Button_Click_1(object sender, RoutedEventArgs e)//отследить
         {
-
+            var selected = (sender as Button).DataContext as suitcase;
+            NavigationService.Navigate(new BaggageStatusPage(selected, 1));
         }
-
         private void btnTreck_Click(object sender, RoutedEventArgs e)
         {
-
+            var selected = (sender as Button).DataContext as suitcase;
+            NavigationService.Navigate(new BaggageStatusPage(selected, 0));
         }
     }
 }

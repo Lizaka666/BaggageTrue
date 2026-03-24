@@ -3,13 +3,53 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
-      xmlns:local="clr-namespace:BagaggeReestr.PagesAll"
       mc:Ignorable="d" 
-      d:DesignHeight="450" d:DesignWidth="800"
-      Title="AddBaggage">
+      d:DesignHeight="700" d:DesignWidth="800"
+      Title="Регистрация багажа" Background="White">
 
     <Grid>
-        <TextBlock HorizontalAlignment="Center" Text="В разработке" VerticalAlignment="Center" FontSize="30"/>
+        <Grid.Background>
+            <ImageBrush ImageSource="Background\Bagagge.jpg" Stretch="UniformToFill" Opacity="0.5"/>
+        </Grid.Background>
 
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 20" Text="Новый чемодан" 
+                       FontSize="25" FontWeight="Black"/>
+
+            <TextBlock HorizontalAlignment="Left" Text="Модель" FontSize="16" />
+            <TextBox x:Name="tbModel" Width="226" Height="23" FontSize="15" BorderBrush="Black" Margin="0 0 0 10"/>
+
+            <TextBlock HorizontalAlignment="Left" Text="Цвет" FontSize="16" />
+            <TextBox x:Name="tbColor" Width="226" Height="23" FontSize="15" BorderBrush="Black" Margin="0 0 0 10"/>
+
+            <TextBlock HorizontalAlignment="Left" Text="Материал" FontSize="16" />
+            <TextBox x:Name="tbMaterial" Width="226" Height="23" FontSize="15" BorderBrush="Black" Margin="0 0 0 10"/>
+
+            <TextBlock HorizontalAlignment="Left" Text="Вес (кг)" FontSize="16" />
+            <TextBox x:Name="tbWeight" Width="226" Height="23" FontSize="15" BorderBrush="Black" Margin="0 0 0 10"/>
+
+            <TextBlock HorizontalAlignment="Left" Text="Фото чемодана" FontSize="16" />
+            <Border BorderBrush="Black" BorderThickness="1" Width="226" Height="120" Margin="0 5 0 10" Background="White">
+                <Image x:Name="imgBaggage" Stretch="Uniform" />
+            </Border>
+            <Button x:Name="btnSelectPhoto" Content="Выбрать фото" Click="btnSelectPhoto_Click" 
+                    Width="226" Height="25" Background="#B0E0E6" BorderBrush="Black" Margin="0 0 0 10"/>
+
+            <CheckBox x:Name="cbAggressive" Content="Агрессивный" Margin="0 0 0 5"/>
+            <CheckBox x:Name="cbMagic" Content="Магический фон" Margin="0 0 0 5"/>
+            <CheckBox x:Name="cbEscaping" Content="Склонность к побегу" Margin="0 0 0 15"/>
+
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="btnSave" Content="Сохранить" Click="btnSave_Click" 
+                        Width="107" Height="30" Margin="0 0 10 0"
+                        Background="#B0E0E6" BorderBrush="Black" BorderThickness="1"/>
+
+                <Button x:Name="btnBack" Content="Отмена" Click="btnBack_Click" 
+                        Width="113" Height="30"
+                        Background="#B0E0E6" BorderBrush="Black" BorderThickness="1"/>
+            </StackPanel>
+
+        </StackPanel>
     </Grid>
 </Page>

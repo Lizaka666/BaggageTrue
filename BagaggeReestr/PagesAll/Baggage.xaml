@@ -9,7 +9,9 @@
       Title="Baggage">
 
     <Grid>
-
+        <Grid.Background>
+            <ImageBrush ImageSource="Background/Bagagge.jpg" Stretch="UniformToFill" Opacity="0.5"/>
+        </Grid.Background>
         <Grid.RowDefinitions>
             <RowDefinition Height="30"/>
             <!-- 📊 Панель управления -->
@@ -18,23 +20,28 @@
             <RowDefinition Height="50"/>
             <!-- 📝 Панель состояния -->
         </Grid.RowDefinitions>
-        <TextBlock Text="Реестр чемоданов"
+        <TextBlock Text="Мои чемоданы"
          Grid.Row="0" FontSize="20"
          HorizontalAlignment="Left"
          Margin="20,0,0,0"/>
         <Grid Grid.Row="1" Margin="20,0,20,10">
-            <ListView x:Name="listBaggage">
+            <ListView x:Name="listBaggage" HorizontalContentAlignment="Stretch">
                 <ListView.ItemTemplate>
                     <DataTemplate>
                         <!--  КАРТОЧКА -->
-                        <Border>
-                            <Grid>
+                            <Border BorderBrush="#CCCCCC" 
+                        BorderThickness="1" 
+                        CornerRadius="8" 
+                        Margin="5" 
+                        Padding="10" 
+                        Background="White">
+                                <Grid>
                                 <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="200"/>
+                                    <ColumnDefinition Width="250"/>
                                     <!-- 🖼️ Изображение -->
                                     <ColumnDefinition Width="*"/>
                                     <!-- 📝 Описание-->
-                                    <ColumnDefinition Width="200"/>
+                                    <ColumnDefinition Width="auto"/>
                                     <!-- 🎭 Действия-->
                                 </Grid.ColumnDefinitions>
                                 <!-- 🖼️ ИЗОБРАЖЕНИЕ -->
@@ -60,21 +67,26 @@
                                          <Run Text="{Binding qr_code}"/>
                                     </TextBlock>
                                 </StackPanel>
-                                <!-- 🎭 ДЕЙСТВИЯ С  -->
-                                <StackPanel Grid.Column="2">
-                                    <!--  Отследить -->
-                                    <Button x:Name="btnTreck" Tag="{Binding}" Click="btnTreck_Click">
-                                        <StackPanel Orientation="Horizontal">
-                                            <TextBlock Text="Отследить" Margin="5,0,0,0"/>
-                                        </StackPanel>
-                                    </Button>
-                                    <Button Click="Button_Click_1">
-                                        <StackPanel Orientation="Horizontal">
-                                            <TextBlock Text="История инцидентов" Margin="5,0,0,0"/>
-                                        </StackPanel>
-                                    </Button>
+                                <!-- 🎭 ДЕЙСТВИЯ -->
+                                <StackPanel Grid.Column="2" HorizontalAlignment="Right">
+                                    <Button x:Name="btnTreck" 
+                                        Click="btnTreck_Click" 
+                                        Content="Отследить"
+                                        Width="180" 
+                                        Height="35" 
+                                        Background="Aquamarine"
+                                        Cursor="Hand"/>
+                                    <Button Click="Button_Click_1" 
+                                        Content="История инцидентов"
+                                        Width="180" 
+                                        Height="35" 
+                                        Margin="0,10,0,0" 
+                                        Background="White"
+                                        BorderThickness="1"
+                                        Cursor="Hand"/>
                                 </StackPanel>
                             </Grid>
+                                
                         </Border>
                     </DataTemplate>
 

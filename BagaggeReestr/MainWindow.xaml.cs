@@ -24,8 +24,15 @@ namespace BagaggeReestr
         public MainWindow()
         {
             InitializeComponent();
-            AppConnect.ClassAppConnect.model01 = new AppConnect.baggage_portal_systemEntities();
+            //AppConnect.ClassAppConnect.model01 = new AppConnect.baggage_portal_systemEntities(); //колледж
+
+            AppConnect.ClassAppConnect.model01 = new AppConnect.baggage_portal_systemEntities1();  //дом
             AppConnect.ClassAppConnect.MainFrame = CoolFrame;
+            CoolFrame.Navigated += (s, e) =>
+            {
+                var page = e.Content as Page;
+                this.Title = page.Title; // Устанавливаем заголовок из свойства Title страницы
+            };
             CoolFrame.Navigate(new PagesAll.PageAuth());
         }
 

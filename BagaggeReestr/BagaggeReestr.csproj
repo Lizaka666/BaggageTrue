@@ -76,23 +76,23 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="AppConnect\baggage_registration.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\blacklist.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\ClassAppConnect.cs" />
     <Compile Include="AppConnect\confiscated_item.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\flight.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\incident.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\inspection.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\Model1.Context.cs">
       <AutoGen>True</AutoGen>
@@ -109,14 +109,29 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Model1.edmx</DependentUpon>
     </Compile>
+    <Compile Include="AppConnect\ModelHome.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ModelHome.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AppConnect\ModelHome.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ModelHome.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AppConnect\ModelHome.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ModelHome.edmx</DependentUpon>
+    </Compile>
     <Compile Include="AppConnect\suitcase.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\tracking.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="AppConnect\users.cs">
-      <DependentUpon>Model1.tt</DependentUpon>
+      <DependentUpon>ModelHome.tt</DependentUpon>
     </Compile>
     <Compile Include="MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
@@ -127,6 +142,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="PagesAll\Baggage.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="PagesAll\BaggageStatusPage.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -141,6 +160,9 @@
     </Compile>
     <Compile Include="PagesAll\Baggage.xaml.cs">
       <DependentUpon>Baggage.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="PagesAll\BaggageStatusPage.xaml.cs">
+      <DependentUpon>BaggageStatusPage.xaml</DependentUpon>
     </Compile>
     <Compile Include="PagesAll\PageAuth.xaml.cs">
       <DependentUpon>PageAuth.xaml</DependentUpon>
@@ -169,6 +191,13 @@
     <None Include="AppConnect\Model1.edmx.diagram">
       <DependentUpon>Model1.edmx</DependentUpon>
     </None>
+    <EntityDeploy Include="AppConnect\ModelHome.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>ModelHome.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <None Include="AppConnect\ModelHome.edmx.diagram">
+      <DependentUpon>ModelHome.edmx</DependentUpon>
+    </None>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -190,6 +219,33 @@
       <DependentUpon>Model1.edmx</DependentUpon>
       <LastGenOutput>Model1.cs</LastGenOutput>
     </Content>
+    <Content Include="AppConnect\ModelHome.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>ModelHome.edmx</DependentUpon>
+      <LastGenOutput>ModelHome.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="AppConnect\ModelHome.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>ModelHome.edmx</DependentUpon>
+      <LastGenOutput>ModelHome.cs</LastGenOutput>
+    </Content>
+    <Resource Include="PagesAll\Image\Bagagge10.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge11.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge12.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge13.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge14.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge01.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge02.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge03.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge04.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge05.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge06.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge07.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge08.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge09.jpg" />
+    <Resource Include="PagesAll\Image\Bagagge00.jpg" />
+    <Resource Include="PagesAll\Background\Bagagge.jpg" />
+    <Resource Include="PagesAll\Background\Auth.jpg" />
   </ItemGroup>
   <ItemGroup>
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />

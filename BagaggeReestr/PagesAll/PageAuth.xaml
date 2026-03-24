@@ -8,6 +8,9 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="PageAuth" Background="White">
     <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="Background\Auth.jpg" Stretch="UniformToFill" Opacity="0.5"/>
+        </Grid.Background>
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
 
             <TextBlock HorizontalAlignment="Center" Margin = "0 0 0 30" TextWrapping="Wrap" Text="Autorization" VerticalAlignment="Center" FontSize="25" FontWeight="Black"/>

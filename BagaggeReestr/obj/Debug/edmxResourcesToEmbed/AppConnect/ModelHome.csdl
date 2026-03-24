@@ -1,0 +1,489 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="baggage_portal_systemModel1" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="baggage_registration">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="suitcase_id" Type="Int32" />
+    <Property Name="flight_id" Type="Int32" />
+    <Property Name="passenger_id" Type="Int32" />
+    <Property Name="registration_weight" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="registration_time" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="checkin_counter" Type="Int32" />
+    <Property Name="operator_id" Type="Int32" />
+    <Property Name="receipt" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="flight" Relationship="Self.FK__baggage_r__fligh__4E88ABD4" FromRole="baggage_registration" ToRole="flight" />
+    <NavigationProperty Name="users" Relationship="Self.FK__baggage_r__opera__4F7CD00D" FromRole="baggage_registration" ToRole="users" />
+    <NavigationProperty Name="users1" Relationship="Self.FK__baggage_r__passe__5070F446" FromRole="baggage_registration" ToRole="users" />
+    <NavigationProperty Name="suitcase" Relationship="Self.FK__baggage_r__suitc__5165187F" FromRole="baggage_registration" ToRole="suitcase" />
+  </EntityType>
+  <EntityType Name="blacklist">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="suitcase_id" Type="Int32" />
+    <Property Name="owner_id" Type="Int32" />
+    <Property Name="reason" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="level" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="added_date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="added_by_id" Type="Int32" />
+    <Property Name="expiry_date" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="users" Relationship="Self.FK__blacklist__added__52593CB8" FromRole="blacklist" ToRole="users" />
+    <NavigationProperty Name="users1" Relationship="Self.FK__blacklist__owner__534D60F1" FromRole="blacklist" ToRole="users" />
+    <NavigationProperty Name="suitcase" Relationship="Self.FK__blacklist__suitc__5441852A" FromRole="blacklist" ToRole="suitcase" />
+  </EntityType>
+  <EntityType Name="confiscated_item">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="suitcase_id" Type="Int32" />
+    <Property Name="inspector_id" Type="Int32" />
+    <Property Name="item_name" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="category" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="prohibition_level" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="quantity" Type="Int32" />
+    <Property Name="unit_of_measure" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="confiscation_date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="storage_location" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="is_destroyed" Type="Boolean" />
+    <Property Name="destruction_date" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="users" Relationship="Self.FK__confiscat__inspe__5535A963" FromRole="confiscated_item" ToRole="users" />
+    <NavigationProperty Name="suitcase" Relationship="Self.FK__confiscat__suitc__5629CD9C" FromRole="confiscated_item" ToRole="suitcase" />
+  </EntityType>
+  <EntityType Name="flight">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="destination_portal" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="datetime" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="status" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="terminal" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="operator_id" Type="Int32" />
+    <Property Name="suitcase_count" Type="Int32" />
+    <Property Name="note" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="baggage_registration" Relationship="Self.FK__baggage_r__fligh__4E88ABD4" FromRole="flight" ToRole="baggage_registration" />
+    <NavigationProperty Name="users" Relationship="Self.FK__flight__operator__571DF1D5" FromRole="flight" ToRole="users" />
+    <NavigationProperty Name="incident" Relationship="Self.FK__incident__flight__5812160E" FromRole="flight" ToRole="incident" />
+    <NavigationProperty Name="tracking" Relationship="Self.FK__tracking__flight__5DCAEF64" FromRole="flight" ToRole="tracking" />
+  </EntityType>
+  <EntityType Name="incident">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="suitcase_id" Type="Int32" />
+    <Property Name="flight_id" Type="Int32" />
+    <Property Name="type" Type="String" MaxLength="30" FixedLength="false" Unicode="true" />
+    <Property Name="date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="location" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="status" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="responsible_id" Type="Int32" />
+    <Property Name="damage_amount" Type="Decimal" Precision="12" Scale="2" />
+    <NavigationProperty Name="flight" Relationship="Self.FK__incident__flight__5812160E" FromRole="incident" ToRole="flight" />
+    <NavigationProperty Name="users" Relationship="Self.FK__incident__respon__59063A47" FromRole="incident" ToRole="users" />
+    <NavigationProperty Name="suitcase" Relationship="Self.FK__incident__suitca__59FA5E80" FromRole="incident" ToRole="suitcase" />
+  </EntityType>
+  <EntityType Name="inspection">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="suitcase_id" Type="Int32" />
+    <Property Name="inspector_id" Type="Int32" />
+    <Property Name="date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="inspection_type" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="result" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="conclusion" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="photo_evidence" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="users" Relationship="Self.FK__inspectio__inspe__5AEE82B9" FromRole="inspection" ToRole="users" />
+    <NavigationProperty Name="suitcase" Relationship="Self.FK__inspectio__suitc__5BE2A6F2" FromRole="inspection" ToRole="suitcase" />
+  </EntityType>
+  <EntityType Name="suitcase">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="qr_code" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="owner_id" Type="Int32" />
+    <Property Name="model" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="color" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="material" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="weight" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="danger_level" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="danger_sign" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="status" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="registration_date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="last_update" Type="DateTime" Precision="3" />
+    <Property Name="photo" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="is_aggressive" Type="Boolean" />
+    <Property Name="has_magic_background" Type="Boolean" />
+    <Property Name="is_escaping" Type="Boolean" />
+    <NavigationProperty Name="baggage_registration" Relationship="Self.FK__baggage_r__suitc__5165187F" FromRole="suitcase" ToRole="baggage_registration" />
+    <NavigationProperty Name="blacklist" Relationship="Self.FK__blacklist__suitc__5441852A" FromRole="suitcase" ToRole="blacklist" />
+    <NavigationProperty Name="confiscated_item" Relationship="Self.FK__confiscat__suitc__5629CD9C" FromRole="suitcase" ToRole="confiscated_item" />
+    <NavigationProperty Name="incident" Relationship="Self.FK__incident__suitca__59FA5E80" FromRole="suitcase" ToRole="incident" />
+    <NavigationProperty Name="inspection" Relationship="Self.FK__inspectio__suitc__5BE2A6F2" FromRole="suitcase" ToRole="inspection" />
+    <NavigationProperty Name="users" Relationship="Self.FK__suitcase__owner___5CD6CB2B" FromRole="suitcase" ToRole="users" />
+    <NavigationProperty Name="tracking" Relationship="Self.FK__tracking__suitca__5FB337D6" FromRole="suitcase" ToRole="tracking" />
+  </EntityType>
+  <EntityType Name="tracking">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="suitcase_id" Type="Int32" />
+    <Property Name="flight_id" Type="Int32" />
+    <Property Name="coordinate" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="status" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="time" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="scanned_by_id" Type="Int32" />
+    <NavigationProperty Name="flight" Relationship="Self.FK__tracking__flight__5DCAEF64" FromRole="tracking" ToRole="flight" />
+    <NavigationProperty Name="suitcase" Relationship="Self.FK__tracking__suitca__5FB337D6" FromRole="tracking" ToRole="suitcase" />
+    <NavigationProperty Name="users" Relationship="Self.FK__tracking__scanne__5EBF139D" FromRole="tracking" ToRole="users" />
+  </EntityType>
+  <EntityType Name="users">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="full_name" Type="String" MaxLength="200" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="role" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="ticket_number" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="badge" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="phone" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="registration_date" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="last_login" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="baggage_registration" Relationship="Self.FK__baggage_r__opera__4F7CD00D" FromRole="users" ToRole="baggage_registration" />
+    <NavigationProperty Name="baggage_registration1" Relationship="Self.FK__baggage_r__passe__5070F446" FromRole="users" ToRole="baggage_registration" />
+    <NavigationProperty Name="blacklist" Relationship="Self.FK__blacklist__added__52593CB8" FromRole="users" ToRole="blacklist" />
+    <NavigationProperty Name="blacklist1" Relationship="Self.FK__blacklist__owner__534D60F1" FromRole="users" ToRole="blacklist" />
+    <NavigationProperty Name="confiscated_item" Relationship="Self.FK__confiscat__inspe__5535A963" FromRole="users" ToRole="confiscated_item" />
+    <NavigationProperty Name="flight" Relationship="Self.FK__flight__operator__571DF1D5" FromRole="users" ToRole="flight" />
+    <NavigationProperty Name="incident" Relationship="Self.FK__incident__respon__59063A47" FromRole="users" ToRole="incident" />
+    <NavigationProperty Name="inspection" Relationship="Self.FK__inspectio__inspe__5AEE82B9" FromRole="users" ToRole="inspection" />
+    <NavigationProperty Name="suitcase" Relationship="Self.FK__suitcase__owner___5CD6CB2B" FromRole="users" ToRole="suitcase" />
+    <NavigationProperty Name="tracking" Relationship="Self.FK__tracking__scanne__5EBF139D" FromRole="users" ToRole="tracking" />
+  </EntityType>
+  <Association Name="FK__baggage_r__fligh__4E88ABD4">
+    <End Role="flight" Type="Self.flight" Multiplicity="0..1" />
+    <End Role="baggage_registration" Type="Self.baggage_registration" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="flight">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="baggage_registration">
+        <PropertyRef Name="flight_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__baggage_r__opera__4F7CD00D">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="baggage_registration" Type="Self.baggage_registration" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="baggage_registration">
+        <PropertyRef Name="operator_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__baggage_r__passe__5070F446">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="baggage_registration" Type="Self.baggage_registration" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="baggage_registration">
+        <PropertyRef Name="passenger_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__baggage_r__suitc__5165187F">
+    <End Role="suitcase" Type="Self.suitcase" Multiplicity="0..1" />
+    <End Role="baggage_registration" Type="Self.baggage_registration" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="suitcase">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="baggage_registration">
+        <PropertyRef Name="suitcase_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__blacklist__added__52593CB8">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="blacklist" Type="Self.blacklist" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="blacklist">
+        <PropertyRef Name="added_by_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__blacklist__owner__534D60F1">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="blacklist" Type="Self.blacklist" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="blacklist">
+        <PropertyRef Name="owner_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__blacklist__suitc__5441852A">
+    <End Role="suitcase" Type="Self.suitcase" Multiplicity="0..1" />
+    <End Role="blacklist" Type="Self.blacklist" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="suitcase">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="blacklist">
+        <PropertyRef Name="suitcase_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__confiscat__inspe__5535A963">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="confiscated_item" Type="Self.confiscated_item" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="confiscated_item">
+        <PropertyRef Name="inspector_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__confiscat__suitc__5629CD9C">
+    <End Role="suitcase" Type="Self.suitcase" Multiplicity="0..1" />
+    <End Role="confiscated_item" Type="Self.confiscated_item" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="suitcase">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="confiscated_item">
+        <PropertyRef Name="suitcase_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__flight__operator__571DF1D5">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="flight" Type="Self.flight" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="flight">
+        <PropertyRef Name="operator_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__incident__flight__5812160E">
+    <End Role="flight" Type="Self.flight" Multiplicity="0..1" />
+    <End Role="incident" Type="Self.incident" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="flight">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="incident">
+        <PropertyRef Name="flight_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__tracking__flight__5DCAEF64">
+    <End Role="flight" Type="Self.flight" Multiplicity="0..1" />
+    <End Role="tracking" Type="Self.tracking" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="flight">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="tracking">
+        <PropertyRef Name="flight_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__incident__respon__59063A47">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="incident" Type="Self.incident" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="incident">
+        <PropertyRef Name="responsible_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__incident__suitca__59FA5E80">
+    <End Role="suitcase" Type="Self.suitcase" Multiplicity="0..1" />
+    <End Role="incident" Type="Self.incident" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="suitcase">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="incident">
+        <PropertyRef Name="suitcase_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__inspectio__inspe__5AEE82B9">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="inspection" Type="Self.inspection" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="inspection">
+        <PropertyRef Name="inspector_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__inspectio__suitc__5BE2A6F2">
+    <End Role="suitcase" Type="Self.suitcase" Multiplicity="0..1" />
+    <End Role="inspection" Type="Self.inspection" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="suitcase">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="inspection">
+        <PropertyRef Name="suitcase_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__suitcase__owner___5CD6CB2B">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="suitcase" Type="Self.suitcase" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="suitcase">
+        <PropertyRef Name="owner_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__tracking__suitca__5FB337D6">
+    <End Role="suitcase" Type="Self.suitcase" Multiplicity="0..1" />
+    <End Role="tracking" Type="Self.tracking" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="suitcase">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="tracking">
+        <PropertyRef Name="suitcase_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__tracking__scanne__5EBF139D">
+    <End Role="users" Type="Self.users" Multiplicity="0..1" />
+    <End Role="tracking" Type="Self.tracking" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="users">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="tracking">
+        <PropertyRef Name="scanned_by_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="baggage_portal_systemEntities1" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="baggage_registration" EntityType="Self.baggage_registration" />
+    <EntitySet Name="blacklist" EntityType="Self.blacklist" />
+    <EntitySet Name="confiscated_item" EntityType="Self.confiscated_item" />
+    <EntitySet Name="flight" EntityType="Self.flight" />
+    <EntitySet Name="incident" EntityType="Self.incident" />
+    <EntitySet Name="inspection" EntityType="Self.inspection" />
+    <EntitySet Name="suitcase" EntityType="Self.suitcase" />
+    <EntitySet Name="tracking" EntityType="Self.tracking" />
+    <EntitySet Name="users" EntityType="Self.users" />
+    <AssociationSet Name="FK__baggage_r__fligh__4E88ABD4" Association="Self.FK__baggage_r__fligh__4E88ABD4">
+      <End Role="flight" EntitySet="flight" />
+      <End Role="baggage_registration" EntitySet="baggage_registration" />
+    </AssociationSet>
+    <AssociationSet Name="FK__baggage_r__opera__4F7CD00D" Association="Self.FK__baggage_r__opera__4F7CD00D">
+      <End Role="users" EntitySet="users" />
+      <End Role="baggage_registration" EntitySet="baggage_registration" />
+    </AssociationSet>
+    <AssociationSet Name="FK__baggage_r__passe__5070F446" Association="Self.FK__baggage_r__passe__5070F446">
+      <End Role="users" EntitySet="users" />
+      <End Role="baggage_registration" EntitySet="baggage_registration" />
+    </AssociationSet>
+    <AssociationSet Name="FK__baggage_r__suitc__5165187F" Association="Self.FK__baggage_r__suitc__5165187F">
+      <End Role="suitcase" EntitySet="suitcase" />
+      <End Role="baggage_registration" EntitySet="baggage_registration" />
+    </AssociationSet>
+    <AssociationSet Name="FK__blacklist__added__52593CB8" Association="Self.FK__blacklist__added__52593CB8">
+      <End Role="users" EntitySet="users" />
+      <End Role="blacklist" EntitySet="blacklist" />
+    </AssociationSet>
+    <AssociationSet Name="FK__blacklist__owner__534D60F1" Association="Self.FK__blacklist__owner__534D60F1">
+      <End Role="users" EntitySet="users" />
+      <End Role="blacklist" EntitySet="blacklist" />
+    </AssociationSet>
+    <AssociationSet Name="FK__blacklist__suitc__5441852A" Association="Self.FK__blacklist__suitc__5441852A">
+      <End Role="suitcase" EntitySet="suitcase" />
+      <End Role="blacklist" EntitySet="blacklist" />
+    </AssociationSet>
+    <AssociationSet Name="FK__confiscat__inspe__5535A963" Association="Self.FK__confiscat__inspe__5535A963">
+      <End Role="users" EntitySet="users" />
+      <End Role="confiscated_item" EntitySet="confiscated_item" />
+    </AssociationSet>
+    <AssociationSet Name="FK__confiscat__suitc__5629CD9C" Association="Self.FK__confiscat__suitc__5629CD9C">
+      <End Role="suitcase" EntitySet="suitcase" />
+      <End Role="confiscated_item" EntitySet="confiscated_item" />
+    </AssociationSet>
+    <AssociationSet Name="FK__flight__operator__571DF1D5" Association="Self.FK__flight__operator__571DF1D5">
+      <End Role="users" EntitySet="users" />
+      <End Role="flight" EntitySet="flight" />
+    </AssociationSet>
+    <AssociationSet Name="FK__incident__flight__5812160E" Association="Self.FK__incident__flight__5812160E">
+      <End Role="flight" EntitySet="flight" />
+      <End Role="incident" EntitySet="incident" />
+    </AssociationSet>
+    <AssociationSet Name="FK__tracking__flight__5DCAEF64" Association="Self.FK__tracking__flight__5DCAEF64">
+      <End Role="flight" EntitySet="flight" />
+      <End Role="tracking" EntitySet="tracking" />
+    </AssociationSet>
+    <AssociationSet Name="FK__incident__respon__59063A47" Association="Self.FK__incident__respon__59063A47">
+      <End Role="users" EntitySet="users" />
+      <End Role="incident" EntitySet="incident" />
+    </AssociationSet>
+    <AssociationSet Name="FK__incident__suitca__59FA5E80" Association="Self.FK__incident__suitca__59FA5E80">
+      <End Role="suitcase" EntitySet="suitcase" />
+      <End Role="incident" EntitySet="incident" />
+    </AssociationSet>
+    <AssociationSet Name="FK__inspectio__inspe__5AEE82B9" Association="Self.FK__inspectio__inspe__5AEE82B9">
+      <End Role="users" EntitySet="users" />
+      <End Role="inspection" EntitySet="inspection" />
+    </AssociationSet>
+    <AssociationSet Name="FK__inspectio__suitc__5BE2A6F2" Association="Self.FK__inspectio__suitc__5BE2A6F2">
+      <End Role="suitcase" EntitySet="suitcase" />
+      <End Role="inspection" EntitySet="inspection" />
+    </AssociationSet>
+    <AssociationSet Name="FK__suitcase__owner___5CD6CB2B" Association="Self.FK__suitcase__owner___5CD6CB2B">
+      <End Role="users" EntitySet="users" />
+      <End Role="suitcase" EntitySet="suitcase" />
+    </AssociationSet>
+    <AssociationSet Name="FK__tracking__suitca__5FB337D6" Association="Self.FK__tracking__suitca__5FB337D6">
+      <End Role="suitcase" EntitySet="suitcase" />
+      <End Role="tracking" EntitySet="tracking" />
+    </AssociationSet>
+    <AssociationSet Name="FK__tracking__scanne__5EBF139D" Association="Self.FK__tracking__scanne__5EBF139D">
+      <End Role="users" EntitySet="users" />
+      <End Role="tracking" EntitySet="tracking" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

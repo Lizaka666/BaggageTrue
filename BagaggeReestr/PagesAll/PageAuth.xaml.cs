@@ -31,9 +31,9 @@ namespace BagaggeReestr.PagesAll
             string CurrentRole = "Passenger";
             if (Logistician.IsChecked == true)
             {
-                CurrentRole = "Logistican";
+                CurrentRole = "Logistician";
             }
-            else if(Passenger.IsChecked == true)
+            else if (Passenger.IsChecked == true)
             {
                 CurrentRole = "Passenger";
             }
@@ -41,42 +41,33 @@ namespace BagaggeReestr.PagesAll
             {
                 CurrentRole = "Inspector";
             }
-            var userCheckRole = ClassAppConnect.model01.users.FirstOrDefault(x => CurrentRole == x.role);
-            if (userCheckRole == null) MessageBox.Show("Такого пользователя нет", "Ошибка авторизации",         //ПРОВЕРКА РОЛИ ДОДЕЛАТЬ ВЫВОД ТИПО У ВАС НЕТ КАБИНЕТА
-                            MessageBoxButton.OK, MessageBoxImage.Error);
-
-
-            if (userCheckRole.role == "Passenger")
-            {
-                try
+            try
                 {
-
-                    var userObj = ClassAppConnect.model01.users.FirstOrDefault(x => x.full_name == Login.Text && x.ticket_number == BiletNum.Text && CurrentRole == x.role);
+                    var userObj = ClassAppConnect.model01.users.FirstOrDefault(x => x.full_name == Login.Text && x.ticket_number == BiletNum.Text && CurrentRole == x.role );
                     if (userObj == null)
                     {
                         MessageBox.Show("Такого пользователя нет", "Ошибка авторизации",
                             MessageBoxButton.OK, MessageBoxImage.Error);
                     }
+                    else if (userObj.role == "Logistician" || userObj.role == "Inspector")
+                    {
+                        MessageBox.Show("Для вашей роли нет кабинета!", "Ошибка авторизации",
+                                    MessageBoxButton.OK, MessageBoxImage.Error);
+                    }
                     else
                     {
+                        ClassAppConnect.CurrentUser = userObj;
                         MessageBox.Show("Здравствуйте, Пассажир " + userObj.full_name + "!\n" + "Номер вашего билета: " + userObj.ticket_number,
                             "Уведомление", MessageBoxButton.OK, MessageBoxImage.Information);
                         ClassAppConnect.MainFrame.Navigate(new Baggage());//главная страница
                     }
                 }
-                catch (Exception ex)
-                {
-
-                    MessageBox.Show("Ошибки" + ex.Message.ToString(), "Критическая ошибка приложения", MessageBoxButton.OK, MessageBoxImage.Information);
-                }
-            }
-
-            else if (Logistician.IsChecked == true || Inspector.IsChecked == true)
+            catch (Exception ex)
             {
-                MessageBox.Show("Для вашей роли нет кабинета!", "Ошибка авторизации",
-                            MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show("Ошибки " + ex.Message.ToString(), "Критическая ошибка приложения", MessageBoxButton.OK, MessageBoxImage.Information);
             }
-            }
+            
+        }
 
         private void ButonReg_Click(object sender, RoutedEventArgs e)
         {

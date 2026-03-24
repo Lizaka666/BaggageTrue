@@ -10,5 +10,7 @@
 
 [assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("appconnect/model1.context.tt")]
 [assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("appconnect/model1.tt")]
+[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("appconnect/modelhome.context.tt")]
+[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("appconnect/modelhome.tt")]
 
 
