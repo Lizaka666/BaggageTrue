@@ -30,6 +30,29 @@ namespace BagaggeReestr.PagesAll
 
         private void btnSave_Click(object sender, RoutedEventArgs e)
         {
+            string errors = "";
+
+            if (string.IsNullOrWhiteSpace(tbModel.Text))
+                errors += "Введите модель чемодана\n";
+
+            if (string.IsNullOrWhiteSpace(tbColor.Text))
+                errors += "Укажите цвет\n";
+
+            if (string.IsNullOrWhiteSpace(tbMaterial.Text))
+                errors += "Укажите материал\n";
+
+            // Проверка веса: должен быть числом и больше 0
+            if (!decimal.TryParse(tbWeight.Text, out decimal weightValue) || weightValue <= 0)
+                errors += "Введите корректный вес (больше 0)\n";
+
+            // 2. Если есть ошибки — показываем их и прерываем выполнение
+            if (errors != "")
+            {
+                MessageBox.Show(errors, "Внимание!", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            // 3. Если дошли сюда — данные в порядке, сохраняем
             try
             {
                 suitcase newSuit = new suitcase()
@@ -39,9 +62,8 @@ namespace BagaggeReestr.PagesAll
                     model = tbModel.Text,
                     color = tbColor.Text,
                     material = tbMaterial.Text,
-                    weight = decimal.TryParse(tbWeight.Text, out decimal w) ? w : 0,
+                    weight = weightValue, // Используем уже проверенное число
 
-                    // Сохраняем путь к фото (или само фото, если база поддерживает)
                     photo = _selectedImagePath,
 
                     status = "Registered",
@@ -54,14 +76,15 @@ namespace BagaggeReestr.PagesAll
                 ClassAppConnect.model01.suitcase.Add(newSuit);
                 ClassAppConnect.model01.SaveChanges();
 
-                MessageBox.Show("Данные сохранены!");
+                MessageBox.Show("Чемодан успешно зарегистрирован!", "Успех", MessageBoxButton.OK, MessageBoxImage.Information);
                 NavigationService.GoBack();
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Ошибка: " + ex.Message);
+                // Если база все равно ругнется, выведем подробности
+                MessageBox.Show("Ошибка сохранения в базу: " + ex.Message);
             }
-        
+
         }
 
         private void btnBack_Click(object sender, RoutedEventArgs e)

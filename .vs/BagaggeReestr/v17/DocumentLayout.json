@@ -3,12 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\c#\\baggage\\baggagetrue\\bagaggereestr\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\c#\\baggage\\baggagetrue\\bagaggereestr\\pagesall\\background\\images_1.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\background\\images_1.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\addbaggage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\addbaggage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\c#\\baggage\\baggagetrue\\bagaggereestr\\pagesall\\baggage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
       "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\baggage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\addbaggage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\addbaggage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\baggage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\baggage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\c#\\baggage\\baggagetrue\\bagaggereestr\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\mainwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\appconnect\\classappconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\appconnect\\classappconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\pageauth.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -17,18 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\pageauth.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\pageauth.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\addbaggage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\addbaggage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\addbaggage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\pagesall\\addbaggage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\appconnect\\classappconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\appconnect\\classappconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\pagesall\\baggagestatuspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -43,14 +59,6 @@
       "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\appconnect\\modelhome.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\bagaggereestr\\appconnect\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
       "RelativeMoniker": "D:0:0:{1EB7460C-7186-4B47-A169-78D1888D8668}|BagaggeReestr\\BagaggeReestr.csproj|solutionrelative:bagaggereestr\\appconnect\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
     }
@@ -62,69 +70,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PagesAll\\AddBaggage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
-              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
-              "RelativeToolTip": "BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-24T14:49:00.158Z"
+              "DocumentIndex": 1,
+              "Title": "images_1.ico - Icon [256x145, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\Background\\images_1.ico",
+              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\Background\\images_1.ico",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\Background\\images_1.ico - Icon [256x145, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "RelativeToolTip": "BagaggeReestr\\PagesAll\\Background\\images_1.ico - Icon [256x145, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-03-25T19:06:23.992Z",
+              "EditorCaption": " - Icon [256x145, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PageAuth.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml",
-              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\PageAuth.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml",
-              "RelativeToolTip": "BagaggeReestr\\PagesAll\\PageAuth.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BagaggeReestr\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml",
+              "RelativeToolTip": "BagaggeReestr\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-24T14:37:21.447Z"
+              "WhenOpened": "2026-03-25T18:09:32.486Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "AddBaggage.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\AddBaggage.xaml",
               "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\AddBaggage.xaml",
               "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\AddBaggage.xaml",
               "RelativeToolTip": "BagaggeReestr\\PagesAll\\AddBaggage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-05T14:56:07.066Z"
+              "WhenOpened": "2026-03-05T14:56:07.066Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PageAuth.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
-              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
-              "RelativeToolTip": "BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAkwAwAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T12:49:01.743Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Baggage.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\Baggage.xaml",
-              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\Baggage.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\Baggage.xaml",
-              "RelativeToolTip": "BagaggeReestr\\PagesAll\\Baggage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-05T13:11:34.029Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Baggage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\Baggage.xaml.cs",
               "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\Baggage.xaml.cs",
@@ -137,7 +123,82 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BagaggeReestr\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BagaggeReestr\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAvwCIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:25:37.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddBaggage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
+              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
+              "RelativeToolTip": "BagaggeReestr\\PagesAll\\AddBaggage.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwD4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T14:49:00.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "Baggage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\Baggage.xaml",
+              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\Baggage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\Baggage.xaml",
+              "RelativeToolTip": "BagaggeReestr\\PagesAll\\Baggage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T13:11:34.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BagaggeReestr\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml",
+              "RelativeToolTip": "BagaggeReestr\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-25T17:12:26.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PageAuth.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
+              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
+              "RelativeToolTip": "BagaggeReestr\\PagesAll\\PageAuth.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:49:01.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PageAuth.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml",
+              "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\PageAuth.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\PageAuth.xaml",
+              "RelativeToolTip": "BagaggeReestr\\PagesAll\\PageAuth.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-24T14:37:21.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "ClassAppConnect.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\AppConnect\\ClassAppConnect.cs",
               "RelativeDocumentMoniker": "BagaggeReestr\\AppConnect\\ClassAppConnect.cs",
@@ -145,11 +206,12 @@
               "RelativeToolTip": "BagaggeReestr\\AppConnect\\ClassAppConnect.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T12:34:59.093Z"
+              "WhenOpened": "2026-02-12T12:34:59.093Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "PagesAll\\BaggageStatusPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\BaggageStatusPage.xaml.cs",
               "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\BaggageStatusPage.xaml.cs",
@@ -161,7 +223,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "BaggageStatusPage.xaml",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\PagesAll\\BaggageStatusPage.xaml",
               "RelativeDocumentMoniker": "BagaggeReestr\\PagesAll\\BaggageStatusPage.xaml",
@@ -172,7 +234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "ModelHome.edmx [Diagram1]",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\AppConnect\\ModelHome.edmx",
               "RelativeDocumentMoniker": "BagaggeReestr\\AppConnect\\ModelHome.edmx",
@@ -183,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "Model1.edmx [Diagram1]",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\AppConnect\\Model1.edmx",
               "RelativeDocumentMoniker": "BagaggeReestr\\AppConnect\\Model1.edmx",
@@ -191,29 +253,6 @@
               "RelativeToolTip": "BagaggeReestr\\AppConnect\\Model1.edmx [Diagram1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
               "WhenOpened": "2026-02-12T12:29:05.212Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "BagaggeReestr\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml",
-              "RelativeToolTip": "BagaggeReestr\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-12T12:25:38.263Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "BagaggeReestr\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\\u043F\u0440\u043E\u0433\u0435\u0440\u0441\u0442\u0432\u043E\\C#\\Baggage\\BaggageTrue\\BagaggeReestr\\MainWindow.xaml.cs",
-              "RelativeToolTip": "BagaggeReestr\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAvwCEAAABeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-12T12:25:37.544Z"
             }
           ]
         }

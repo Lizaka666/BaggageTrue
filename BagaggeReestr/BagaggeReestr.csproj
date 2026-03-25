@@ -229,6 +229,9 @@
       <DependentUpon>ModelHome.edmx</DependentUpon>
       <LastGenOutput>ModelHome.cs</LastGenOutput>
     </Content>
+    <Resource Include="PagesAll\Background\images_1.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="PagesAll\Image\Bagagge10.jpg" />
     <Resource Include="PagesAll\Image\Bagagge11.jpg" />
     <Resource Include="PagesAll\Image\Bagagge12.jpg" />
